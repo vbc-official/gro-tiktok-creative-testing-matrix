@@ -1,0 +1,17 @@
+{
+  "name": "gro-tiktok-creative-testing-matrix",
+  "displayName": "Rapid TikTok Ads Creative Testing Matrix and Spark Ad Scaling (Ma trận thử nghiệm Creative TikTok Ads tốc độ cao và nhân rộng Spark Ads)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-tiktok-creative-testing-matrix",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Rapid TikTok Ads Creative Testing Matrix and Spark Ad Scaling | Ma trận thử nghiệm Creative TikTok Ads tốc độ cao và nhân rộng Spark Ads - Thiết kế ma trận thử nghiệm mẫu quảng cáo",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-tiktok-creative-testing-matrix (Ma trận thử nghiệm Creative TikTok Ads tốc độ cao và nhân rộng Spark Ads) to my current task",
+    "Validate inputs and checklist for gro-tiktok-creative-testing-matrix"
+  ]
+}
